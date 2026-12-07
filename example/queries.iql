@@ -1,0 +1,8 @@
+-- #{ demo
+-- #    { list
+READ FROM "ink_ts_demo" LIMIT 10
+-- #    }
+-- #    { add
+APPEND TO "ink_ts_demo" {"customer": :customer, "amount": :amount}
+-- #    }
+-- #}
